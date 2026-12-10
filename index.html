@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' blob:; img-src 'self' blob:; font-src blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Preview">
+<meta name="theme-color" content="#111111">
+<title>Preview</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="opener.css">
+<script src="opener.js" defer></script>
+</head>
+<body>
+<main id="gate" hidden>
+  <form id="form" autocomplete="on">
+    <h1>Private preview</h1>
+    <input id="name" name="username" type="text" autocomplete="username" value="preview" hidden>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button id="open" type="submit">Open</button>
+    <p id="say" role="status" aria-live="polite"></p>
+  </form>
+</main>
+<p id="wait">Opening…</p>
+<noscript><p>This page needs JavaScript to open.</p></noscript>
+</body>
+</html>
